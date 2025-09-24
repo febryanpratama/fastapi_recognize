@@ -25,9 +25,8 @@ Cocok untuk use case seperti **presensi karyawan** atau **monitoring customer di
     python3 -m venv facerecog_api
     source facerecog_api/bin/activate
     ```
+3. Instalasi package yang dibutuhkan dengan perintah `pip install -r requirements.txt`
 
-3. Running Fast Api
+4. Running Fast Api
  `uvicorn face_api:app --reload`
     
-Running API
-Mau saya bikinkan juga contoh **requirements.txt** isi pastinya biar sekali jalan `pip install -r requirements.txt` langsung berhasil?
